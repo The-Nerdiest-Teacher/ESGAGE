@@ -6,6 +6,7 @@
  *     (Nick's browser extension) and the MATCHS / CLASSEMENT lists of pages like the 7e/8e one
  *   - playoff finals and semi-finals become "exploits" on their own
  *   - individual medals: the 1st, 2nd and 3rd places on the cross-country pages
+ *     and in the COMPETITIONS list of the swimming pages (NATATION below)
  *
  * Only the tournaments are typed by hand, in EXPLOITS below.
  * Both pages (French and English) read this file: type each exploit once.
@@ -80,6 +81,11 @@
   var COURSES = [
     { saison: "2026-2027", page: "/equipes/coursdefond-2026-2027.html", fr: "Course de fond secondaire", en: "High school cross-country" },
     { saison: "2026-2027", page: "/equipes/coursdefond-78-2026-2027.html", fr: "Course de fond 7e/8e", en: "Grade 7/8 cross-country" }
+  ];
+
+  // Swimming pages: 1st to 3rd places in their COMPETITIONS list become medals
+  var NATATION = [
+    { saison: "2026-2027", page: "/equipes/natation-2026-2027.html", fr: "Natation", en: "Swimming" }
   ];
 
   var NIVEAUX = {
@@ -253,7 +259,54 @@
           return out;
         })
         .catch(function () { return []; });
-    })).then(function (lists) { return [].concat.apply([], lists); });
+    }));
+  }
+
+  // Reads the COMPETITIONS list of a swimming page (the page's own script, same site).
+  function readCompetitions(html) {
+    var start = html.indexOf("var COMPETITIONS = [");
+    if (start < 0) return [];
+    var i = html.indexOf("[", start), depth = 0, quote = null;
+    for (var j = i; j < html.length; j++) {
+      var ch = html[j];
+      if (quote) { if (ch === "\\") j++; else if (ch === quote) quote = null; continue; }
+      if (ch === '"' || ch === "'") quote = ch;
+      else if (ch === "[") depth++;
+      else if (ch === "]" && --depth === 0) break;
+    }
+    try { return new Function("return " + html.slice(i, j + 1))() || []; } catch (e) { return []; }
+  }
+
+  function loadSwimMedals() {
+    return Promise.all(NATATION.map(function (c) {
+      return fetch(c.page, { cache: "no-cache" })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function (html) {
+          var out = [];
+          readCompetitions(html).forEach(function (meet) {
+            (meet.resultats || []).forEach(function (r) {
+              var place = parseInt(r.place, 10);
+              if (!(place >= 1 && place <= 3)) return;
+              var event = EN ? (r.epreuveEn || r.epreuve) : r.epreuve;
+              var cat = EN ? (r.categorieEn || r.categorie) : r.categorie;
+              out.push({
+                course: c, place: place,
+                name: String(r.nom || "").split(/,\s*/).join(", "),
+                race: esc(event) + (cat ? " · " + esc(cat) : "") + (r.egalite ? " (" + tr("ex æquo", "tie") + ")" : ""),
+                meet: tr(meet.nom, meet.nomEn || meet.nom)
+              });
+            });
+          });
+          return out;
+        })
+        .catch(function () { return []; });
+    }));
+  }
+
+  function loadAllMedals() {
+    return Promise.all([loadMedals(), loadSwimMedals()]).then(function (res) {
+      return [].concat.apply([], res[0].concat(res[1]));
+    });
   }
 
   // ── Rendering ─────────────────────────────────────────────────────────────
@@ -389,8 +442,8 @@
       return '<li class="col-md-6 col-lg-4"><a class="palm-indiv" href="' + esc(link(m.course.page)) + '">' +
         '<span class="palm-indiv-medal ' + c[0] + '" role="img" aria-label="' + c[1] + '"><i class="bi bi-award-fill" aria-hidden="true"></i></span>' +
         '<span class="palm-indiv-body"><strong>' + esc(m.name) + '</strong>' +
-        '<span>' + ordinal(m.place) + " " + tr("place", "place") + ' · ' + m.race + '</span>' +
-        '<span class="palm-muted">' + esc(tr(m.course.fr, m.course.en)) + ' · ' + seasonLabel(m.course.saison) + '</span></span>' +
+        '<span>' + (EN || m.place !== 1 ? ordinal(m.place) : "1<sup>re</sup>") + " " + tr("place", "place") + ' · ' + m.race + '</span>' +
+        '<span class="palm-muted">' + esc(tr(m.course.fr, m.course.en)) + (m.meet ? ' · ' + esc(m.meet) : '') + ' · ' + seasonLabel(m.course.saison) + '</span></span>' +
         '</a></li>';
     }).join("");
   }
@@ -412,7 +465,7 @@
         jobs.push(fetchTeam(team).then(function (got) { return seasonOf(season, team, got); }));
       });
     });
-    Promise.all([Promise.all(jobs), loadMedals()]).then(function (res) {
+    Promise.all([Promise.all(jobs), loadAllMedals()]).then(function (res) {
       var seasons = res[0].filter(Boolean), medals = res[1];
       var nb = renderExploits(seasons, document.getElementById("palm-exploits"));
       var best = renderBest(seasons, document.getElementById("palm-best"));
