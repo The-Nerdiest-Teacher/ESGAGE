@@ -32,7 +32,7 @@
   //     titre_fr: "Championnat HSSAA", titre_en: "HSSAA championship", resultat_fr: "Champions", resultat_en: "Champions", niveau: "or" },
   var EXPLOITS = [
     { saison: "2026-2027", date: "2026-12-02", dates_fr: "2 et 3 décembre 2026", dates_en: "December 2 and 3, 2026",
-      cle: "basketball-filles-senior",
+      cle: "volleyball-filles-senior",
       titre_fr: "Tournoi Franco", titre_en: "Franco tournament",
       resultat_fr: "Championnes de la division A", resultat_en: "A division champions", niveau: "or" },
     { saison: "2026-2027", date: "2026-11-18", cle: "basketball-garcons-senior",
