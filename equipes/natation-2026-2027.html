@@ -108,17 +108,65 @@ html.dark-mode .nat-status.done { background: #5c636a; }
 //   resultats : une ligne par nage. Nom = prénom + initiale(s) du nom (« Emma M. »).
 //     { nom: "Emma M.", epreuve: "50 m libre", categorie: "Filles junior", temps: "31.45", place: 3 }
 //     categorie et place sont facultatifs. Les places 1, 2 et 3 reçoivent une médaille.
+//     Facultatif : epreuveEn / categorieEn (traduction anglaise exacte), egalite: true (place ex æquo).
+//     Relais : les 4 noms séparés par des virgules (« Emma M., Léa B., ... »), un nom par ligne à l'écran.
 //     Épreuves traduites en anglais toutes seules : libre, dos, brasse, papillon, 4 nages, relais.
 var COMPETITIONS = [
   {
-    nom: "1re compétition", nomEn: "First meet",
+    nom: "2e compétition de la ligue", nomEn: "League Meet 2",
     date: "2026-11-19",
     lieu: "Université McMaster, Hamilton", lieuEn: "McMaster University, Hamilton",
     resultats: [
+      { nom: "Mariam E., Jackson T., Keegan H., Laura K.", epreuve: "relais 4 nages 4 x 50 m", epreuveEn: "4 x 50 m medley relay", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "2:25.69", place: 6 },
+      { nom: "Laura K.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 15 ans et plus", categorieEn: "Girls 15 & over", temps: "33.07", place: 4 },
+      { nom: "Llyr D.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Garçons 15 ans et plus", categorieEn: "Boys 15 & over", temps: "32.20", place: 29 },
+      { nom: "Claire P.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "36.52", place: 12 },
+      { nom: "Kenzie F.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "37.15", place: 15 },
+      { nom: "Sarah K.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "38.25", place: 22 },
+      { nom: "Emmylou M.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "38.75", place: 24 },
+      { nom: "Hazal K.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "39.49", place: 29 },
+      { nom: "Anita G.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "39.81", place: 30 },
+      { nom: "Lycia N.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "42.15", place: 46 },
+      { nom: "Juliette R.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "46.41", place: 67 },
+      { nom: "Camila L.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "47.05", place: 73 },
+      { nom: "Salma E.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "54.06", place: 91 },
+      { nom: "Serageldin S.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Garçons 13-14 ans", categorieEn: "Boys 13-14", temps: "30.57", place: 6 },
+      { nom: "Thomas G.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Garçons 13-14 ans", categorieEn: "Boys 13-14", temps: "34.37", place: 15 },
+      { nom: "Thaï N.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Garçons 13-14 ans", categorieEn: "Boys 13-14", temps: "41.47", place: 44 },
+      { nom: "Adam H.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Garçons 13-14 ans", categorieEn: "Boys 13-14", temps: "53.25", place: 75 },
+      { nom: "Charlie T.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "31.27", place: 19 },
+      { nom: "Lama H.", epreuve: "50 m libre", epreuveEn: "50 m freestyle", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "35.85", place: 43 },
+      { nom: "Mariam E.", epreuve: "50 m dos", epreuveEn: "50 m backstroke", categorie: "Filles 15 ans et plus", categorieEn: "Girls 15 & over", temps: "39.53", place: 3 },
+      { nom: "Jackson T.", epreuve: "50 m dos", epreuveEn: "50 m backstroke", categorie: "Garçons 15 ans et plus", categorieEn: "Boys 15 & over", temps: "35.50", place: 6 },
+      { nom: "Sarah K.", epreuve: "50 m dos", epreuveEn: "50 m backstroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "45.53", place: 6 },
+      { nom: "Hazal K.", epreuve: "50 m dos", epreuveEn: "50 m backstroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "46.90", place: 10 },
+      { nom: "Camila L.", epreuve: "50 m dos", epreuveEn: "50 m backstroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "53.93", place: 31, egalite: true },
+      { nom: "Lama H.", epreuve: "100 m dos", epreuveEn: "100 m backstroke", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "1:28.75", place: 18 },
+      { nom: "Laura K.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Filles 15 ans et plus", categorieEn: "Girls 15 & over", temps: "42.64", place: 2 },
+      { nom: "Llyr D.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Garçons 15 ans et plus", categorieEn: "Boys 15 & over", temps: "36.91", place: 3 },
+      { nom: "Jackson T.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Garçons 15 ans et plus", categorieEn: "Boys 15 & over", temps: "37.58", place: 4 },
+      { nom: "Claire P.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "47.02", place: 8 },
+      { nom: "Emmylou M.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "47.42", place: 11 },
+      { nom: "Kenzie F.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "51.48", place: 21 },
+      { nom: "Juliette R.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "53.91", place: 26 },
+      { nom: "Salma E.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "1:08.81", place: 47 },
+      { nom: "Serageldin S.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Garçons 13-14 ans", categorieEn: "Boys 13-14", temps: "40.24", place: 2 },
+      { nom: "Thomas G.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Garçons 13-14 ans", categorieEn: "Boys 13-14", temps: "49.68", place: 15 },
+      { nom: "Adam H.", epreuve: "50 m brasse", epreuveEn: "50 m breaststroke", categorie: "Garçons 13-14 ans", categorieEn: "Boys 13-14", temps: "58.67", place: 27 },
+      { nom: "Keegan H.", epreuve: "100 m 4 nages", epreuveEn: "100 m IM", categorie: "Garçons 15 ans et plus", categorieEn: "Boys 15 & over", temps: "1:20.92", place: 5 },
+      { nom: "Charlie T.", epreuve: "100 m libre", epreuveEn: "100 m freestyle", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "1:09.93", place: 10 },
+      { nom: "Elliotte T.", epreuve: "100 m libre", epreuveEn: "100 m freestyle", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "1:17.41", place: 16 },
+      { nom: "Keegan H.", epreuve: "50 m papillon", epreuveEn: "50 m butterfly", categorie: "Garçons 15 ans et plus", categorieEn: "Boys 15 & over", temps: "37.21", place: 9 },
+      { nom: "Elliotte T.", epreuve: "50 m papillon", epreuveEn: "50 m butterfly", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "42.49", place: 23 },
+      { nom: "Mariam E., Sarah K., Kenzie F., Laura K.", epreuve: "relais libre 4 x 50 m", epreuveEn: "4 x 50 m freestyle relay", categorie: "Filles 15 ans et plus", categorieEn: "Girls 15 & over", temps: "2:20.35", place: 1, egalite: true },
+      { nom: "Serageldin S., Jackson T., Llyr D., Keegan H.", epreuve: "relais libre 4 x 50 m", epreuveEn: "4 x 50 m freestyle relay", categorie: "Garçons 15 ans et plus", categorieEn: "Boys 15 & over", temps: "2:03.99", place: 7 },
+      { nom: "Claire P., Anita G., Hazal K., Kenzie F.", epreuve: "relais libre 4 x 50 m", epreuveEn: "4 x 50 m freestyle relay", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "2:34.01", place: 5 },
+      { nom: "Emmylou M., Lycia N., Mary M., Camila L.", epreuve: "relais libre 4 x 50 m", epreuveEn: "4 x 50 m freestyle relay", categorie: "Filles 13-14 ans", categorieEn: "Girls 13-14", temps: "2:48.73", place: 11 },
+      { nom: "Charlie T., Thomas G., Llyr D., Serageldin S.", epreuve: "relais libre 4 x 50 m", epreuveEn: "4 x 50 m freestyle relay", categorie: "Mixte 13 ans et plus", categorieEn: "Mixed 13 & over", temps: "2:12.69", place: 6 }
     ]
   },
   {
-    nom: "2e compétition", nomEn: "Second meet",
+    nom: "3e compétition de la ligue", nomEn: "League Meet 3",
     date: "2026-12-10",
     lieu: "Université McMaster, Hamilton", lieuEn: "McMaster University, Hamilton",
     resultats: [
@@ -165,9 +213,10 @@ COMPETITIONS.forEach(function(c) {
       var m = MEDALS[n];
       var place = isNaN(n) ? esc(r.place || "") :
         (m ? '<span class="nat-medal ' + m[0] + '" title="' + m[1] + '" role="img" aria-label="' + m[1] + '"><i class="bi bi-award-fill"></i></span>' : '') +
-        '<span class="nat-place">' + n + '<sup>' + (GAGE_EN ? enOrdinalSuffix(n) : (n === 1 ? "re" : "e")) + '</sup></span>';
-      html += '<tr' + (m ? ' class="nat-podium"' : '') + '><td>' + esc(r.nom) + '</td><td>' + esc(trEvent(r.epreuve, STROKES)) +
-        (r.categorie ? '<span class="nat-cat">' + esc(trEvent(r.categorie, CATS)) + '</span>' : '') +
+        '<span class="nat-place">' + n + '<sup>' + (GAGE_EN ? enOrdinalSuffix(n) : (n === 1 ? "re" : "e")) + '</sup></span>' +
+        (r.egalite ? '<span class="nat-cat">' + tr("ex æquo", "tie") + '</span>' : '');
+      html += '<tr' + (m ? ' class="nat-podium"' : '') + '><td>' + String(r.nom || "").split(/,\s*/).map(esc).join("<br>") + '</td><td>' + esc(GAGE_EN && r.epreuveEn ? r.epreuveEn : trEvent(r.epreuve, STROKES)) +
+        (r.categorie ? '<span class="nat-cat">' + esc(GAGE_EN && r.categorieEn ? r.categorieEn : trEvent(r.categorie, CATS)) + '</span>' : '') +
         '</td><td><span class="nat-time">' + esc(r.temps) + '</span></td><td>' + place + '</td></tr>';
     });
     html += '</tbody></table></div>';
