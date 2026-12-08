@@ -14,6 +14,7 @@
   flex: 1 1 130px;
   max-width: 160px;
 }
+a.sport-card { text-decoration: none; color: inherit; }
 .sport-card:hover {
   border-color: var(--accent-color);
   transform: translateY(-4px);
