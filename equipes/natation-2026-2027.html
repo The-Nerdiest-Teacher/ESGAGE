@@ -47,15 +47,18 @@
 .nat-cat { display: block; font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 12px; opacity: 0.75; }
 .nat-time { font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 15px; white-space: nowrap; }
 .nat-place { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 16px; color: var(--accent-color); }
+.nat-group { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 0; padding: 14px 20px 8px; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 19px; color: var(--heading-color); border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 70%); }
+.nat-group i { color: var(--accent-color); font-size: 16px; }
+.nat-group-count { font-weight: 600; font-size: 13px; opacity: 0.7; }
 .nat-empty { padding: 4px 20px 20px; margin: 0; font-style: italic; opacity: 0.8; }
 .nat-medal { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; margin-right: 8px; font-size: 15px; color: #fff; vertical-align: middle; box-shadow: 0 2px 6px rgba(0,0,0,0.25); }
 .nat-medal.gold { background: linear-gradient(135deg, #f9d423, #e0a800); }
 .nat-medal.silver { background: linear-gradient(135deg, #e0e0e0, #9e9e9e); }
 .nat-medal.bronze { background: linear-gradient(135deg, #e09a5b, #a0522d); }
 .nat-card tr.nat-podium td { background: color-mix(in srgb, #cd7f32, transparent 90%); font-weight: 600; }
-@media (max-width: 575px) { .nat-card th, .nat-card td { padding: 8px 12px; } .nat-card-head, .nat-meta { padding-left: 14px; padding-right: 14px; } }
+@media (max-width: 575px) { .nat-card th, .nat-card td { padding: 8px 12px; } .nat-card-head, .nat-meta, .nat-group { padding-left: 14px; padding-right: 14px; } }
 html.dark-mode .nat-card { box-shadow: 0 4px 18px rgba(0,0,0,0.35); }
-html.dark-mode .nat-place, html.dark-mode .nat-status.upcoming, html.dark-mode .nat-meta i { color: #6fcf8f; }
+html.dark-mode .nat-place, html.dark-mode .nat-status.upcoming, html.dark-mode .nat-meta i, html.dark-mode .nat-group i { color: #6fcf8f; }
 html.dark-mode .nat-status.done { background: #5c636a; }
 </style>
 </head>
@@ -106,8 +109,9 @@ html.dark-mode .nat-status.done { background: #5c636a; }
 // Une ligne { ... } par compétition, la plus récente en haut ou en bas, comme vous voulez.
 //   date : "AAAA-MM-JJ"   lieu / lieuEn : le lieu en français / en anglais
 //   resultats : une ligne par nage. Nom = prénom + initiale(s) du nom (« Emma M. »).
-//     { nom: "Emma M.", epreuve: "50 m libre", categorie: "Filles junior", temps: "31.45", place: 3 }
-//     categorie et place sont facultatifs. Les places 1, 2 et 3 reçoivent une médaille.
+//     { nom: "Emma M.", epreuve: "50 m libre", categorie: "Filles 13-14 ans", temps: "31.45", place: 3 }
+//     categorie et place sont facultatifs. Les places 1, 2 et 3 reçoivent une médaille (ici et dans le Palmarès).
+//     Chaque categorie a son propre tableau, dans l'ordre de la liste GROUPES plus bas.
 //     Facultatif : epreuveEn / categorieEn (traduction anglaise exacte), egalite: true (place ex æquo).
 //     Relais : les 4 noms séparés par des virgules (« Emma M., Léa B., ... »), un nom par ligne à l'écran.
 //     Épreuves traduites en anglais toutes seules : libre, dos, brasse, papillon, 4 nages, relais.
@@ -187,6 +191,10 @@ function trEvent(text, list) {
 }
 function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function(c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
+// Ordre des tableaux : 13-14 ans, puis 15 ans et plus, filles avant garçons, mixte à la fin.
+var GROUPES = ["Filles 13-14 ans", "Garçons 13-14 ans", "Filles 15 ans et plus", "Garçons 15 ans et plus", "Mixte 13 ans et plus"];
+function groupRank(key) { var i = GROUPES.indexOf(key); return i < 0 ? GROUPES.length : i; }
+
 var MEDALS = { 1: ["gold", tr("Médaille d'or", "Gold medal")], 2: ["silver", tr("Médaille d'argent", "Silver medal")], 3: ["bronze", tr("Médaille de bronze", "Bronze medal")] };
 var meetsBox = document.getElementById("meets-container");
 var today = new Date(); today.setHours(0, 0, 0, 0);
@@ -206,20 +214,35 @@ COMPETITIONS.forEach(function(c) {
     '<span><i class="bi bi-geo-alt-fill"></i>' + esc(tr(c.lieu, c.lieuEn || c.lieu)) + '</span></div>';
 
   if (hasResults) {
-    html += '<div class="table-responsive"><table><thead><tr><th>' + tr("Nageur·euse", "Swimmer") + '</th><th>' + tr("Épreuve", "Event") +
-      '</th><th>' + tr("Temps", "Time") + '</th><th>' + tr("Place", "Place") + '</th></tr></thead><tbody>';
+    // Un tableau par catégorie (âge et sexe), dans l'ordre de GROUPES, puis les autres.
+    var groups = [];
     c.resultats.forEach(function(r) {
-      var n = parseInt(r.place, 10);
-      var m = MEDALS[n];
-      var place = isNaN(n) ? esc(r.place || "") :
-        (m ? '<span class="nat-medal ' + m[0] + '" title="' + m[1] + '" role="img" aria-label="' + m[1] + '"><i class="bi bi-award-fill"></i></span>' : '') +
-        '<span class="nat-place">' + n + '<sup>' + (GAGE_EN ? enOrdinalSuffix(n) : (n === 1 ? "re" : "e")) + '</sup></span>' +
-        (r.egalite ? '<span class="nat-cat">' + tr("ex æquo", "tie") + '</span>' : '');
-      html += '<tr' + (m ? ' class="nat-podium"' : '') + '><td>' + String(r.nom || "").split(/,\s*/).map(esc).join("<br>") + '</td><td>' + esc(GAGE_EN && r.epreuveEn ? r.epreuveEn : trEvent(r.epreuve, STROKES)) +
-        (r.categorie ? '<span class="nat-cat">' + esc(GAGE_EN && r.categorieEn ? r.categorieEn : trEvent(r.categorie, CATS)) + '</span>' : '') +
-        '</td><td><span class="nat-time">' + esc(r.temps) + '</span></td><td>' + place + '</td></tr>';
+      var key = r.categorie || "";
+      var g = groups.filter(function(x) { return x.key === key; })[0];
+      if (!g) groups.push(g = { key: key, label: GAGE_EN && r.categorieEn ? r.categorieEn : trEvent(key, CATS), rows: [] });
+      g.rows.push(r);
     });
-    html += '</tbody></table></div>';
+    groups.sort(function(a, b) { return groupRank(a.key) - groupRank(b.key); });
+    groups.forEach(function(g) {
+      var podiums = g.rows.filter(function(r) { return MEDALS[parseInt(r.place, 10)]; }).length;
+      if (g.key) html += '<h4 class="nat-group"><i class="bi bi-people-fill" aria-hidden="true"></i>' + esc(g.label) +
+        '<span class="nat-group-count">' + g.rows.length + ' ' + tr(g.rows.length > 1 ? "nages" : "nage", g.rows.length > 1 ? "swims" : "swim") +
+        (podiums ? ' · ' + podiums + ' ' + tr(podiums > 1 ? "podiums" : "podium", podiums > 1 ? "podiums" : "podium") : '') + '</span></h4>';
+      html += '<div class="table-responsive"><table><thead><tr><th>' + tr("Nageur·euse", "Swimmer") + '</th><th>' + tr("Épreuve", "Event") +
+        '</th><th>' + tr("Temps", "Time") + '</th><th>' + tr("Place", "Place") + '</th></tr></thead><tbody>';
+      g.rows.forEach(function(r) {
+        var n = parseInt(r.place, 10);
+        var m = MEDALS[n];
+        var place = isNaN(n) ? esc(r.place || "") :
+          (m ? '<span class="nat-medal ' + m[0] + '" title="' + m[1] + '" role="img" aria-label="' + m[1] + '"><i class="bi bi-award-fill"></i></span>' : '') +
+          '<span class="nat-place">' + n + '<sup>' + (GAGE_EN ? enOrdinalSuffix(n) : (n === 1 ? "re" : "e")) + '</sup></span>' +
+          (r.egalite ? '<span class="nat-cat">' + tr("ex æquo", "tie") + '</span>' : '');
+        html += '<tr' + (m ? ' class="nat-podium"' : '') + '><td>' + String(r.nom || "").split(/,\s*/).map(esc).join("<br>") + '</td><td>' +
+          esc(GAGE_EN && r.epreuveEn ? r.epreuveEn : trEvent(r.epreuve, STROKES)) +
+          '</td><td><span class="nat-time">' + esc(r.temps) + '</span></td><td>' + place + '</td></tr>';
+      });
+      html += '</tbody></table></div>';
+    });
   } else {
     html += '<p class="nat-empty"><i class="bi bi-clock me-1"></i>' +
       (past ? tr("Les résultats seront publiés bientôt.", "Results will be posted soon.")
