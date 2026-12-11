@@ -67,7 +67,8 @@
     .then(function (data) {
       var today = isoDate(new Date());
       var events = ((data && data.events) || []).filter(function (e) {
-        return e && e.title && e.start && e.start.slice(0, 10) >= today;
+        // Gym lunch events stay on the Calendrier page (one every school day)
+        return e && e.title && e.start && !e.gym && e.start.slice(0, 10) >= today;
       }).slice(0, MAX_EVENTS);
 
       if (events.length) render(events);

@@ -17,14 +17,14 @@
   var CALENDAR = EN ? "/en/calendrier.html" : "/calendrier.html";
   var MAX_NEXT = 5;
   var T = EN ? {
-    allDay: "All day", side: ["Home game", "Away game"], next: "Coming up",
+    allDay: "All day", side: ["Home game", "Away game"], gym: "Gym (lunch)", next: "Coming up",
     none: "Nothing on the calendar today. Have a great day, Griffons!",
     noNext: "No upcoming events for now.",
     tomorrow: "Tomorrow", loading: "Loading today's events…",
     error: "Today's events could not be loaded. Check your connection and try again.",
     offline: "You're offline: these events may not be up to date."
   } : {
-    allDay: "Toute la journée", side: ["Match à domicile", "Match à l’extérieur"], next: "Prochainement",
+    allDay: "Toute la journée", side: ["Match à domicile", "Match à l’extérieur"], gym: "Gymnase (midi)", next: "Prochainement",
     none: "Rien au calendrier aujourd’hui. Bonne journée, Griffons !",
     noNext: "Aucun événement à venir pour le moment.",
     tomorrow: "Demain", loading: "Chargement des événements du jour…",
@@ -80,7 +80,8 @@
       window.gageEventIconHtml(icon, "cal-event-icon") +
       '<span class="cal-event-text">' +
       '<span class="cal-event-when">' + escapeHtml(whenText(e)) +
-      window.gageGameSideHtml(e, "cal-side", T.side) + "</span>" + // house = home, bus = away
+      window.gageGameSideHtml(e, "cal-side", T.side) + // house = home, bus = away
+      (e.gym ? '<span class="cal-side is-gym"><i class="bi bi-dribbble" aria-hidden="true"></i> ' + T.gym + "</span>" : "") + "</span>" +
       '<strong class="cal-event-title">' + (e.url
         ? '<a href="' + escapeHtml(e.url + (EN ? "?lang=en" : "")) + '">' + escapeHtml(icon.title) + ' <i class="bi bi-arrow-right-short"></i></a>'
         : escapeHtml(icon.title)) + "</strong>" +
@@ -109,7 +110,8 @@
     if (dateEl) dateEl.textContent = cap(fmt(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" }));
 
     var now = events.filter(function (e) { return firstDay(e) <= today && lastDay(e) >= today; });
-    var next = events.filter(function (e) { return firstDay(e) > today; }).slice(0, MAX_NEXT);
+    // Today's gym lunch use shows; the "Coming up" list skips the gym (one every school day)
+    var next = events.filter(function (e) { return firstDay(e) > today && !e.gym; }).slice(0, MAX_NEXT);
 
     root.innerHTML =
       (navigator.onLine === false ? '<p class="today-offline"><i class="bi bi-wifi-off"></i> ' + T.offline + "</p>" : "") +

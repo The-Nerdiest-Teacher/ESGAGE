@@ -166,6 +166,20 @@ html.dark-mode .cal-chip.is-away { background: rgba(212, 160, 23, 0.18); border-
 html.dark-mode .cal-chip-side.is-home, html.dark-mode .cal-side.is-home { background: #2a7d47; }
 html.dark-mode .cal-dots i.is-away { background: #e0b43a; }
 
+/* GYM AT LUNCH (the gym's own Outlook calendar, "gym": true): purple, with a filter */
+.cal-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -4px 0 14px; }
+.cal-filter-label { font-size: 13px; font-weight: 600; margin-right: 4px; }
+.cal-view.is-gym.active { background: #6a3d9a; border-color: #6a3d9a; }
+.cal-chip.is-gym { background: rgba(106, 61, 154, 0.14); border-left-color: #6a3d9a; }
+.cal-chip-side.is-gym, .cal-side.is-gym { background: #6a3d9a; color: #fff; }
+.cal-dots i.is-gym { background: #6a3d9a; }
+.cal-event.is-gym .cal-event-icon { background: rgba(106, 61, 154, 0.14); color: #6a3d9a; }
+html.dark-mode .cal-chip.is-gym { background: rgba(176, 140, 220, 0.18); border-left-color: #b08cdc; }
+html.dark-mode .cal-chip-side.is-gym, html.dark-mode .cal-side.is-gym,
+html.dark-mode .cal-view.is-gym.active { background: #7d4fb0; border-color: #7d4fb0; color: #fff; }
+html.dark-mode .cal-dots i.is-gym { background: #b08cdc; }
+html.dark-mode .cal-event.is-gym .cal-event-icon { background: rgba(176, 140, 220, 0.18); color: #c9aee8; }
+
 /* SUBSCRIBE PANEL (calendrier.html#s-abonner) */
 .cal-subscribe-section { padding: 0 0 70px; }
 #calendrier-data { padding-bottom: 30px; }

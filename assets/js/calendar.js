@@ -5,6 +5,8 @@
  * calendrier.html#2026-11-05 opens on that day.
  * Games show a house (home) or a bus (away). The "S'abonner" panel under the
  * calendar gives the links to the .ics calendars the same Action writes.
+ * Gym events ("gym": true, from the gym's own Outlook calendar) are purple and
+ * have a filter: Tout / École / Gymnase (midi).
  */
 (function () {
   "use strict";
@@ -20,14 +22,16 @@
     noUpcoming: "No upcoming events for now.", error: "The calendar could not be loaded. Please try again later.",
     loading: "Loading the calendar…", upcoming: "Upcoming events", view: "Calendar view", events: "events", event: "event",
     side: ["Home", "Away"], legend: ["Home game", "Away game"],
-    copied: "Link copied!", copyFailed: "Select the link and copy it.", teams: "One team"
+    copied: "Link copied!", copyFailed: "Select the link and copy it.", teams: "One team",
+    gym: "Gym (lunch)", show: "Show", shows: { all: "Everything", school: "School events", gym: "Gym (lunch)" }
   } : {
     month: "Mois", list: "Liste", today: "Aujourd’hui", prev: "Mois précédent", next: "Mois suivant",
     allDay: "Toute la journée", more: "de plus", none: "Aucun événement cette journée.",
     noUpcoming: "Aucun événement à venir pour le moment.", error: "Le calendrier n’a pas pu être chargé. Réessayez plus tard.",
     loading: "Chargement du calendrier…", upcoming: "Événements à venir", view: "Affichage du calendrier", events: "événements", event: "événement",
     side: ["Domicile", "Extérieur"], legend: ["Match à domicile", "Match à l’extérieur"],
-    copied: "Lien copié !", copyFailed: "Sélectionnez le lien et copiez-le.", teams: "Une équipe"
+    copied: "Lien copié !", copyFailed: "Sélectionnez le lien et copiez-le.", teams: "Une équipe",
+    gym: "Gymnase (midi)", show: "Afficher", shows: { all: "Tout", school: "Événements de l’école", gym: "Gymnase (midi)" }
   };
 
   // Screen readers hear what changed after a click (the calendar is redrawn each time)
@@ -36,7 +40,9 @@
   status.setAttribute("aria-live", "polite");
   root.parentNode.insertBefore(status, root.nextSibling);
 
-  var events = [];
+  var allEvents = [];
+  var events = []; // the ones the filter shows
+  var show = "all"; // all, school or gym
   var view = "month";
   var today = isoDate(new Date());
   var selected = today;
@@ -79,7 +85,11 @@
   // Event names come from Outlook in French; the icon is picked from the name (event-icons.js)
   function title(e) { return e.icon.title; }
   function iconHtml(e, className) { return window.gageEventIconHtml(e.icon, className); }
-  function sideClass(e) { return e.game ? (e.home === false ? " is-away" : " is-home") : ""; }
+  function sideClass(e) { return e.gym ? " is-gym" : e.game ? (e.home === false ? " is-away" : " is-home") : ""; }
+  function gymBadge(e) { return e.gym ? '<span class="cal-side is-gym"><i class="bi bi-dribbble" aria-hidden="true"></i> ' + T.gym + "</span>" : ""; }
+  function applyFilter() {
+    events = allEvents.filter(function (e) { return show === "all" || (show === "gym") === !!e.gym; });
+  }
 
   // First and last day an event covers (all-day "end" is the day after, as in Outlook)
   function firstDay(e) { return e.start.slice(0, 10); }
@@ -108,10 +118,10 @@
   /* ── Pieces ── */
   function eventItem(e) {
     var desc = e.description || "";
-    return '<li class="cal-event' + (e.allDay ? " is-allday" : "") + '">' +
+    return '<li class="cal-event' + (e.allDay ? " is-allday" : "") + (e.gym ? " is-gym" : "") + '">' +
       iconHtml(e, "cal-event-icon") +
       '<span class="cal-event-text">' +
-      '<span class="cal-event-when">' + escapeHtml(whenText(e)) + window.gageGameSideHtml(e, "cal-side", T.side) + "</span>" +
+      '<span class="cal-event-when">' + escapeHtml(whenText(e)) + window.gageGameSideHtml(e, "cal-side", T.side) + gymBadge(e) + "</span>" +
       '<strong class="cal-event-title">' + (e.url
         ? '<a href="' + escapeHtml(e.url + (EN ? "?lang=en" : "")) + '">' + escapeHtml(title(e)) + ' <i class="bi bi-arrow-right-short"></i></a>'
         : escapeHtml(title(e))) + "</strong>" +
@@ -172,10 +182,25 @@
 
   // What the house and the bus mean (only when there are games)
   function legend() {
-    if (!events.some(function (e) { return e.game; })) return "";
-    return '<p class="cal-legend">' +
+    var games = events.some(function (e) { return e.game; });
+    var gym = events.some(function (e) { return e.gym; });
+    if (!games && !gym) return "";
+    return '<p class="cal-legend">' + (games ?
       '<span>' + window.gageGameSideHtml({ game: true, home: true }, "cal-chip-side") + " " + T.legend[0] + "</span>" +
-      '<span>' + window.gageGameSideHtml({ game: true, home: false }, "cal-chip-side") + " " + T.legend[1] + "</span></p>";
+      '<span>' + window.gageGameSideHtml({ game: true, home: false }, "cal-chip-side") + " " + T.legend[1] + "</span>" : "") +
+      (gym ? '<span><span class="cal-chip-side is-gym" aria-hidden="true"><i class="bi bi-dribbble"></i></span> ' + T.gym + "</span>" : "") +
+      "</p>";
+  }
+
+  // Tout / École / Gymnase (midi), only when the gym calendar has events
+  function filterBar() {
+    if (!allEvents.some(function (e) { return e.gym; })) return "";
+    return '<div class="cal-filter" role="group" aria-label="' + T.show + '"><span class="cal-filter-label" aria-hidden="true">' + T.show + "</span>" +
+      ["all", "school", "gym"].map(function (key) {
+        return '<button type="button" class="cal-view' + (show === key ? " active" : "") + (key === "gym" ? " is-gym" : "") +
+          '" data-show="' + key + '" aria-pressed="' + (show === key) + '">' +
+          (key === "gym" ? '<i class="bi bi-dribbble" aria-hidden="true"></i> ' : "") + T.shows[key] + "</button>";
+      }).join("") + "</div>";
   }
 
   function listView() {
@@ -214,14 +239,18 @@
           '<button type="button" class="cal-view' + (view === "month" ? " active" : "") + '" data-view="month" aria-pressed="' + (view === "month") + '"><i class="bi bi-calendar3"></i> ' + T.month + "</button>" +
           '<button type="button" class="cal-view' + (view === "list" ? " active" : "") + '" data-view="list" aria-pressed="' + (view === "list") + '"><i class="bi bi-list-ul"></i> ' + T.list + "</button>" +
         "</div>" +
-      "</div>" +
+      "</div>" + filterBar() +
       (view === "month" ? monthGrid() : listView());
   }
 
   root.addEventListener("click", function (ev) {
     var btn = ev.target.closest("button");
     if (!btn) return;
-    if (btn.dataset.view) {
+    if (btn.dataset.show) {
+      show = btn.dataset.show;
+      applyFilter();
+      try { localStorage.setItem("gage-cal-show", show); } catch (e) {}
+    } else if (btn.dataset.view) {
       view = btn.dataset.view;
       try { localStorage.setItem("gage-cal-view", view); } catch (e) {}
     } else if (btn.dataset.move) {
@@ -235,7 +264,8 @@
     render();
 
     // Redrawing removes the clicked button, so put the keyboard focus back on its new copy
-    var key = btn.dataset.view ? '[data-view="' + btn.dataset.view + '"]'
+    var key = btn.dataset.show ? '[data-show="' + btn.dataset.show + '"]'
+      : btn.dataset.view ? '[data-view="' + btn.dataset.view + '"]'
       : btn.dataset.move ? '[data-move="' + btn.dataset.move + '"]'
       : '[data-day="' + selected + '"]';
     var again = root.querySelector(key);
@@ -247,7 +277,7 @@
         cap(fmt(selected, { weekday: "long", day: "numeric", month: "long" })) + (EN ? ": " : " : ") +
         (count ? count + " " + (count > 1 ? T.events : T.event) : T.none);
     } else {
-      status.textContent = T.upcoming;
+      status.textContent = btn.dataset.show ? T.shows[show] : T.upcoming;
     }
   });
 
@@ -268,8 +298,11 @@
       return res.json();
     })
     .then(function (data) {
-      events = ((data && data.events) || []).filter(function (e) { return e && e.title && e.start; });
-      events.forEach(function (e) { e.icon = window.gageEventIcon(e.title); });
+      allEvents = ((data && data.events) || []).filter(function (e) { return e && e.title && e.start; });
+      allEvents.forEach(function (e) { e.icon = window.gageEventIcon(e.title); });
+      try { show = localStorage.getItem("gage-cal-show") || "all"; } catch (e) {}
+      if (!/^(all|school|gym)$/.test(show)) show = "all";
+      applyFilter();
       render();
       addTeamCalendars((data && data.teams) || []);
     })
