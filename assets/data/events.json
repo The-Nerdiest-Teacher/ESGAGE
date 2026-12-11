@@ -814,10 +814,42 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-07T10:50",
+   "end": "2026-12-07T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS - GYM A",
+   "start": "2026-12-07T10:50",
+   "end": "2026-12-07T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons junior vs White Oaks SS",
    "start": "2026-12-07T15:00",
    "end": "2026-12-07T16:30",
    "allDay": false
+  },
+  {
+   "title": "BBG 78 - GYM A",
+   "start": "2026-12-08T10:50",
+   "end": "2026-12-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2026-12-08T10:50",
+   "end": "2026-12-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
   },
   {
    "title": "Volleyball filles junior vs Acton D.H.S.",
@@ -842,6 +874,14 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
+   "title": "SG 78 - GYM A",
+   "start": "2026-12-09T10:50",
+   "end": "2026-12-09T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons senior vs T.A. Blakelock H.S.",
    "start": "2026-12-09T15:00",
    "allDay": false,
@@ -857,6 +897,22 @@
    "start": "2026-12-10",
    "end": "2026-12-11",
    "allDay": true
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2026-12-10T10:50",
+   "end": "2026-12-10T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-10T10:50",
+   "end": "2026-12-10T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
   },
   {
    "title": "Basketball garçons junior vs E.S. Sainte-Trinite",
@@ -892,6 +948,30 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2026-12-11T10:50",
+   "end": "2026-12-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-14T10:50",
+   "end": "2026-12-14T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2026-12-14T10:50",
+   "end": "2026-12-14T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons junior vs T.A. Blakelock H.S.",
    "start": "2026-12-14T14:30",
    "allDay": false,
@@ -912,6 +992,22 @@
    "end": "2026-12-14T16:00",
    "location": "Gaétan-Gervais",
    "url": "/equipes/basketball-garcons-senior-2026-2027.html"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2026-12-15T10:50",
+   "end": "2026-12-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2026-12-15T10:50",
+   "end": "2026-12-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
   },
   {
    "title": "Volleyball filles junior vs E.S. Sainte-Trinite",
@@ -936,6 +1032,14 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
+   "title": "SG 78 - GYM A",
+   "start": "2026-12-16T10:50",
+   "end": "2026-12-16T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons senior vs Garth Webb S.S.",
    "start": "2026-12-16T15:30",
    "allDay": false,
@@ -945,6 +1049,22 @@
    "end": "2026-12-16T15:30",
    "location": "Garth Webb S.S.",
    "url": "/equipes/basketball-garcons-senior-2026-2027.html"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2026-12-17T10:50",
+   "end": "2026-12-17T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-17T10:50",
+   "end": "2026-12-17T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
   },
   {
    "title": "Basketball garçons junior vs Elsie MacGill S.S.",
@@ -980,6 +1100,174 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2026-12-18T10:50",
+   "end": "2026-12-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-21T10:50",
+   "end": "2026-12-21T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2026-12-21T10:50",
+   "end": "2026-12-21T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2026-12-22T10:50",
+   "end": "2026-12-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2026-12-22T10:50",
+   "end": "2026-12-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2026-12-23T10:50",
+   "end": "2026-12-23T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2026-12-24T10:50",
+   "end": "2026-12-24T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-24T10:50",
+   "end": "2026-12-24T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2026-12-25T10:50",
+   "end": "2026-12-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-28T10:50",
+   "end": "2026-12-28T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2026-12-28T10:50",
+   "end": "2026-12-28T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2026-12-29T10:50",
+   "end": "2026-12-29T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2026-12-29T10:50",
+   "end": "2026-12-29T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2026-12-30T10:50",
+   "end": "2026-12-30T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2026-12-31T10:50",
+   "end": "2026-12-31T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2026-12-31T10:50",
+   "end": "2026-12-31T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-01-01T10:50",
+   "end": "2027-01-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-04T10:50",
+   "end": "2027-01-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-01-04T10:50",
+   "end": "2027-01-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-01-05T10:50",
+   "end": "2027-01-05T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-01-05T10:50",
+   "end": "2027-01-05T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons senior vs King's Christian Collegiate",
    "start": "2027-01-05T15:30",
    "allDay": false,
@@ -1013,6 +1301,14 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
+   "title": "SG 78 - GYM A",
+   "start": "2027-01-06T10:50",
+   "end": "2027-01-06T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons senior vs Oakville Trafalgar H.S.",
    "start": "2027-01-06T15:15",
    "allDay": false,
@@ -1033,6 +1329,22 @@
    "end": "2027-01-06T16:30",
    "location": "Gaétan-Gervais",
    "url": "/equipes/basketball-garcons-junior-2026-2027.html"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-01-07T10:50",
+   "end": "2027-01-07T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-07T10:50",
+   "end": "2027-01-07T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
   },
   {
    "title": "Volleyball filles senior vs Aldershot High School",
@@ -1057,6 +1369,30 @@
    "url": "/equipes/basketball-garcons-junior-2026-2027.html"
   },
   {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-01-08T10:50",
+   "end": "2027-01-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-11T10:50",
+   "end": "2027-01-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-01-11T10:50",
+   "end": "2027-01-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons senior vs Milton D.H.S.",
    "start": "2027-01-11T15:30",
    "allDay": false,
@@ -1066,6 +1402,22 @@
    "end": "2027-01-11T15:30",
    "location": "Milton D.H.S.",
    "url": "/equipes/basketball-garcons-senior-2026-2027.html"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-01-12T10:50",
+   "end": "2027-01-12T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-01-12T10:50",
+   "end": "2027-01-12T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
   },
   {
    "title": "Basketball garçons junior vs E.S. Sainte-Trinite",
@@ -1101,6 +1453,14 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
+   "title": "SG 78 - GYM A",
+   "start": "2027-01-13T10:50",
+   "end": "2027-01-13T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons senior vs M.M. Robinson H.S.",
    "start": "2027-01-13T15:30",
    "allDay": false,
@@ -1134,6 +1494,22 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-01-14T10:50",
+   "end": "2027-01-14T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-14T10:50",
+   "end": "2027-01-14T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Basketball garçons junior vs Craig Kielburger High School",
    "start": "2027-01-14T15:30",
    "allDay": false,
@@ -1145,6 +1521,46 @@
    "url": "/equipes/basketball-garcons-junior-2026-2027.html"
   },
   {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-01-15T10:50",
+   "end": "2027-01-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-18T10:50",
+   "end": "2027-01-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-01-18T10:50",
+   "end": "2027-01-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-01-19T10:50",
+   "end": "2027-01-19T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-01-19T10:50",
+   "end": "2027-01-19T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Volleyball filles junior vs Acton D.H.S.",
    "start": "2027-01-19T15:30",
    "allDay": false,
@@ -1154,6 +1570,1142 @@
    "end": "2027-01-19T15:30",
    "location": "Acton D.H.S.",
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-01-20T10:50",
+   "end": "2027-01-20T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-01-21T10:50",
+   "end": "2027-01-21T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-21T10:50",
+   "end": "2027-01-21T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-01-22T10:50",
+   "end": "2027-01-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-25T10:50",
+   "end": "2027-01-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-01-25T10:50",
+   "end": "2027-01-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-01-26T10:50",
+   "end": "2027-01-26T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-01-26T10:50",
+   "end": "2027-01-26T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-01-27T10:50",
+   "end": "2027-01-27T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-01-28T10:50",
+   "end": "2027-01-28T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-01-28T10:50",
+   "end": "2027-01-28T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-01-29T10:50",
+   "end": "2027-01-29T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-01T10:50",
+   "end": "2027-02-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-02-01T10:50",
+   "end": "2027-02-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-02-02T10:50",
+   "end": "2027-02-02T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-02-02T10:50",
+   "end": "2027-02-02T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-02-03T10:50",
+   "end": "2027-02-03T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-02-04T10:50",
+   "end": "2027-02-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-04T10:50",
+   "end": "2027-02-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-02-05T10:50",
+   "end": "2027-02-05T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-08T10:50",
+   "end": "2027-02-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-02-08T10:50",
+   "end": "2027-02-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-02-09T10:50",
+   "end": "2027-02-09T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-02-09T10:50",
+   "end": "2027-02-09T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-02-10T10:50",
+   "end": "2027-02-10T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-02-11T10:50",
+   "end": "2027-02-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-11T10:50",
+   "end": "2027-02-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-02-12T10:50",
+   "end": "2027-02-12T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-15T10:50",
+   "end": "2027-02-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-02-15T10:50",
+   "end": "2027-02-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-02-16T10:50",
+   "end": "2027-02-16T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-02-16T10:50",
+   "end": "2027-02-16T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-02-17T10:50",
+   "end": "2027-02-17T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-02-18T10:50",
+   "end": "2027-02-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-18T10:50",
+   "end": "2027-02-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-02-19T10:50",
+   "end": "2027-02-19T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-22T10:50",
+   "end": "2027-02-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-02-22T10:50",
+   "end": "2027-02-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-02-23T10:50",
+   "end": "2027-02-23T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-02-23T10:50",
+   "end": "2027-02-23T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-02-24T10:50",
+   "end": "2027-02-24T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-02-25T10:50",
+   "end": "2027-02-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-02-25T10:50",
+   "end": "2027-02-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "INTRAMURAUX - GYM A ET B",
+   "start": "2027-02-26T10:50",
+   "end": "2027-02-26T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-01T10:50",
+   "end": "2027-03-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-03-01T10:50",
+   "end": "2027-03-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-03-02T10:50",
+   "end": "2027-03-02T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-03-02T10:50",
+   "end": "2027-03-02T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-03-03T10:50",
+   "end": "2027-03-03T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-03-04T10:50",
+   "end": "2027-03-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-04T10:50",
+   "end": "2027-03-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-08T10:50",
+   "end": "2027-03-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-03-08T10:50",
+   "end": "2027-03-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-03-09T10:50",
+   "end": "2027-03-09T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-03-09T10:50",
+   "end": "2027-03-09T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-03-10T10:50",
+   "end": "2027-03-10T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-03-11T10:50",
+   "end": "2027-03-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-11T10:50",
+   "end": "2027-03-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-15T10:50",
+   "end": "2027-03-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-03-15T10:50",
+   "end": "2027-03-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-03-16T10:50",
+   "end": "2027-03-16T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-03-16T10:50",
+   "end": "2027-03-16T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-03-17T10:50",
+   "end": "2027-03-17T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-03-18T10:50",
+   "end": "2027-03-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-18T10:50",
+   "end": "2027-03-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-22T10:50",
+   "end": "2027-03-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-03-22T10:50",
+   "end": "2027-03-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-03-23T10:50",
+   "end": "2027-03-23T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-03-23T10:50",
+   "end": "2027-03-23T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-03-24T10:50",
+   "end": "2027-03-24T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-03-25T10:50",
+   "end": "2027-03-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-25T10:50",
+   "end": "2027-03-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-03-29T10:50",
+   "end": "2027-03-29T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-03-29T10:50",
+   "end": "2027-03-29T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-03-30T10:50",
+   "end": "2027-03-30T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-03-30T10:50",
+   "end": "2027-03-30T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-03-31T10:50",
+   "end": "2027-03-31T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-04-01T10:50",
+   "end": "2027-04-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-01T10:50",
+   "end": "2027-04-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-05T10:50",
+   "end": "2027-04-05T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-04-05T10:50",
+   "end": "2027-04-05T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-04-06T10:50",
+   "end": "2027-04-06T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-04-06T10:50",
+   "end": "2027-04-06T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-04-07T10:50",
+   "end": "2027-04-07T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-04-08T10:50",
+   "end": "2027-04-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-08T10:50",
+   "end": "2027-04-08T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-12T10:50",
+   "end": "2027-04-12T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-04-12T10:50",
+   "end": "2027-04-12T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-04-13T10:50",
+   "end": "2027-04-13T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-04-13T10:50",
+   "end": "2027-04-13T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-04-14T10:50",
+   "end": "2027-04-14T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-04-15T10:50",
+   "end": "2027-04-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-15T10:50",
+   "end": "2027-04-15T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-19T10:50",
+   "end": "2027-04-19T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-04-19T10:50",
+   "end": "2027-04-19T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-04-20T10:50",
+   "end": "2027-04-20T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-04-20T10:50",
+   "end": "2027-04-20T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-04-21T10:50",
+   "end": "2027-04-21T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-04-22T10:50",
+   "end": "2027-04-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-22T10:50",
+   "end": "2027-04-22T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-26T10:50",
+   "end": "2027-04-26T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-04-26T10:50",
+   "end": "2027-04-26T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-04-27T10:50",
+   "end": "2027-04-27T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-04-27T10:50",
+   "end": "2027-04-27T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-04-28T10:50",
+   "end": "2027-04-28T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-04-29T10:50",
+   "end": "2027-04-29T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-04-29T10:50",
+   "end": "2027-04-29T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-03T10:50",
+   "end": "2027-05-03T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-05-03T10:50",
+   "end": "2027-05-03T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-05-04T10:50",
+   "end": "2027-05-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-05-04T10:50",
+   "end": "2027-05-04T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-05-05T10:50",
+   "end": "2027-05-05T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-05-06T10:50",
+   "end": "2027-05-06T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-06T10:50",
+   "end": "2027-05-06T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-10T10:50",
+   "end": "2027-05-10T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-05-10T10:50",
+   "end": "2027-05-10T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-05-11T10:50",
+   "end": "2027-05-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-05-11T10:50",
+   "end": "2027-05-11T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-05-12T10:50",
+   "end": "2027-05-12T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-05-13T10:50",
+   "end": "2027-05-13T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-13T10:50",
+   "end": "2027-05-13T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-17T10:50",
+   "end": "2027-05-17T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-05-17T10:50",
+   "end": "2027-05-17T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-05-18T10:50",
+   "end": "2027-05-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-05-18T10:50",
+   "end": "2027-05-18T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-05-19T10:50",
+   "end": "2027-05-19T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-05-20T10:50",
+   "end": "2027-05-20T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-20T10:50",
+   "end": "2027-05-20T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-24T10:50",
+   "end": "2027-05-24T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-05-24T10:50",
+   "end": "2027-05-24T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-05-25T10:50",
+   "end": "2027-05-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-05-25T10:50",
+   "end": "2027-05-25T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-05-26T10:50",
+   "end": "2027-05-26T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-05-27T10:50",
+   "end": "2027-05-27T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-27T10:50",
+   "end": "2027-05-27T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-05-31T10:50",
+   "end": "2027-05-31T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFS",
+   "start": "2027-05-31T10:50",
+   "end": "2027-05-31T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBG 78",
+   "start": "2027-06-01T10:50",
+   "end": "2027-06-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SF 78 - GYM B",
+   "start": "2027-06-01T10:50",
+   "end": "2027-06-01T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "SG 78 - GYM A",
+   "start": "2027-06-02T10:50",
+   "end": "2027-06-02T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "BBF 78 - GYM A",
+   "start": "2027-06-03T10:50",
+   "end": "2027-06-03T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "VBFJ - GYM B",
+   "start": "2027-06-03T10:50",
+   "end": "2027-06-03T11:50",
+   "allDay": false,
+   "gym": true,
+   "location": "Gymnase"
   }
  ],
  "teams": [
