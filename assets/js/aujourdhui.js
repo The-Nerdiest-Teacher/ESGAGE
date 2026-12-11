@@ -75,7 +75,7 @@
   }
 
   function eventItem(e) {
-    var icon = window.gageEventIcon(e.title); // assets/js/event-icons.js
+    var icon = window.gageEventIcon(EN && e.titleEn ? e.titleEn : e.title); // assets/js/event-icons.js
     return '<li class="cal-event' + (e.allDay ? " is-allday" : "") + '">' +
       window.gageEventIconHtml(icon, "cal-event-icon") +
       '<span class="cal-event-text">' +

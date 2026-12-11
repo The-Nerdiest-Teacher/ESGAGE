@@ -450,13 +450,13 @@
    "description": "Activités dans le Gym et maison hantée\nP1 (7e)\nP2 (8e)\nP3 défilé de costumes pour toute l’école et activités pour les 9e\nP4 (10e à 12e)"
   },
   {
-   "title": "Tournoi Filles Senior BB @ LaunchPad",
+   "title": "Tournoi Filles Senior basketball @ LaunchPad",
    "start": "2026-10-30",
    "end": "2026-10-31",
    "allDay": true
   },
   {
-   "title": "Tournoi Garçons Senior BB @ LaunchPad",
+   "title": "Tournoi Garçons Senior basketball @ LaunchPad",
    "start": "2026-10-30",
    "end": "2026-10-31",
    "allDay": true
@@ -506,7 +506,7 @@
    "url": "/equipes/volleyball-garcons-senior-2026-2027.html"
   },
   {
-   "title": "9e - Journée Invitons nos jeunes au travail",
+   "title": "9e – Journée Invitons nos jeunes au travail",
    "start": "2026-11-04",
    "end": "2026-11-05",
    "allDay": true
@@ -616,7 +616,7 @@
    "allDay": true
   },
   {
-   "title": "Tournoi Filles Séniors à JSF BB",
+   "title": "Tournoi Filles Séniors à JSF basketball",
    "start": "2026-11-17",
    "end": "2026-11-18",
    "allDay": true
@@ -639,7 +639,7 @@
    "allDay": true
   },
   {
-   "title": "Natation - compétition à McMaster",
+   "title": "Natation – compétition à McMaster",
    "start": "2026-11-19",
    "end": "2026-11-20",
    "allDay": true
@@ -668,7 +668,7 @@
    "allDay": true
   },
   {
-   "title": "Improvisation - Tournoi Régional I à G-PV,",
+   "title": "Improvisation – Tournoi Régional I à G-PV,",
    "start": "2026-11-23",
    "end": "2026-11-24",
    "allDay": true
@@ -814,18 +814,20 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-07T10:50",
    "end": "2026-12-07T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS - GYM A",
+   "title": "Volleyball filles senior – Gymnase A",
    "start": "2026-12-07T10:50",
    "end": "2026-12-07T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
@@ -836,18 +838,20 @@
    "allDay": false
   },
   {
-   "title": "BBG 78 - GYM A",
+   "title": "Basketball garçons 7e/8e – Gymnase A",
    "start": "2026-12-08T10:50",
    "end": "2026-12-08T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2026-12-08T10:50",
    "end": "2026-12-08T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -874,10 +878,11 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2026-12-09T10:50",
    "end": "2026-12-09T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
@@ -893,24 +898,26 @@
    "url": "/equipes/basketball-garcons-senior-2026-2027.html"
   },
   {
-   "title": "Natation - compétition à McMaster",
+   "title": "Natation – compétition à McMaster",
    "start": "2026-12-10",
    "end": "2026-12-11",
    "allDay": true
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2026-12-10T10:50",
    "end": "2026-12-10T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-10T10:50",
    "end": "2026-12-10T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -948,32 +955,35 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
-   "title": "VBFS - Tournoi @ Elsie MacGill",
+   "title": "Volleyball filles senior – Tournoi @ Elsie MacGill",
    "start": "2026-12-11",
    "end": "2026-12-12",
    "allDay": true
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2026-12-11T10:50",
    "end": "2026-12-11T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-14T10:50",
    "end": "2026-12-14T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2026-12-14T10:50",
    "end": "2026-12-14T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1000,18 +1010,20 @@
    "url": "/equipes/basketball-garcons-senior-2026-2027.html"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2026-12-15T10:50",
    "end": "2026-12-15T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2026-12-15T10:50",
    "end": "2026-12-15T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1038,10 +1050,11 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2026-12-16T10:50",
    "end": "2026-12-16T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1057,18 +1070,20 @@
    "url": "/equipes/basketball-garcons-senior-2026-2027.html"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2026-12-17T10:50",
    "end": "2026-12-17T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-17T10:50",
    "end": "2026-12-17T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1106,170 +1121,191 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2026-12-18T10:50",
    "end": "2026-12-18T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-21T10:50",
    "end": "2026-12-21T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2026-12-21T10:50",
    "end": "2026-12-21T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2026-12-22T10:50",
    "end": "2026-12-22T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2026-12-22T10:50",
    "end": "2026-12-22T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2026-12-23T10:50",
    "end": "2026-12-23T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2026-12-24T10:50",
    "end": "2026-12-24T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-24T10:50",
    "end": "2026-12-24T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2026-12-25T10:50",
    "end": "2026-12-25T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-28T10:50",
    "end": "2026-12-28T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2026-12-28T10:50",
    "end": "2026-12-28T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2026-12-29T10:50",
    "end": "2026-12-29T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2026-12-29T10:50",
    "end": "2026-12-29T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2026-12-30T10:50",
    "end": "2026-12-30T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2026-12-31T10:50",
    "end": "2026-12-31T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2026-12-31T10:50",
    "end": "2026-12-31T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-01-01T10:50",
    "end": "2027-01-01T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-04T10:50",
    "end": "2027-01-04T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-01-04T10:50",
    "end": "2027-01-04T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-01-05T10:50",
    "end": "2027-01-05T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-01-05T10:50",
    "end": "2027-01-05T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1307,10 +1343,11 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-01-06T10:50",
    "end": "2027-01-06T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1337,18 +1374,20 @@
    "url": "/equipes/basketball-garcons-junior-2026-2027.html"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-01-07T10:50",
    "end": "2027-01-07T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-07T10:50",
    "end": "2027-01-07T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1375,26 +1414,29 @@
    "url": "/equipes/basketball-garcons-junior-2026-2027.html"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-01-08T10:50",
    "end": "2027-01-08T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-11T10:50",
    "end": "2027-01-11T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-01-11T10:50",
    "end": "2027-01-11T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1410,18 +1452,20 @@
    "url": "/equipes/basketball-garcons-senior-2026-2027.html"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-01-12T10:50",
    "end": "2027-01-12T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-01-12T10:50",
    "end": "2027-01-12T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1459,10 +1503,11 @@
    "url": "/equipes/volleyball-filles-senior-2026-2027.html"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-01-13T10:50",
    "end": "2027-01-13T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1500,18 +1545,20 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-01-14T10:50",
    "end": "2027-01-14T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-14T10:50",
    "end": "2027-01-14T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1527,42 +1574,47 @@
    "url": "/equipes/basketball-garcons-junior-2026-2027.html"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-01-15T10:50",
    "end": "2027-01-15T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-18T10:50",
    "end": "2027-01-18T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-01-18T10:50",
    "end": "2027-01-18T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-01-19T10:50",
    "end": "2027-01-19T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-01-19T10:50",
    "end": "2027-01-19T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1578,1138 +1630,1280 @@
    "url": "/equipes/volleyball-filles-junior-2026-2027.html"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-01-20T10:50",
    "end": "2027-01-20T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-01-21T10:50",
    "end": "2027-01-21T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-21T10:50",
    "end": "2027-01-21T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-01-22T10:50",
    "end": "2027-01-22T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-25T10:50",
    "end": "2027-01-25T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-01-25T10:50",
    "end": "2027-01-25T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-01-26T10:50",
    "end": "2027-01-26T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-01-26T10:50",
    "end": "2027-01-26T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-01-27T10:50",
    "end": "2027-01-27T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-01-28T10:50",
    "end": "2027-01-28T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-01-28T10:50",
    "end": "2027-01-28T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-01-29T10:50",
    "end": "2027-01-29T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-01T10:50",
    "end": "2027-02-01T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-02-01T10:50",
    "end": "2027-02-01T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-02-02T10:50",
    "end": "2027-02-02T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-02-02T10:50",
    "end": "2027-02-02T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-02-03T10:50",
    "end": "2027-02-03T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-02-04T10:50",
    "end": "2027-02-04T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-04T10:50",
    "end": "2027-02-04T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-02-05T10:50",
    "end": "2027-02-05T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-08T10:50",
    "end": "2027-02-08T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-02-08T10:50",
    "end": "2027-02-08T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-02-09T10:50",
    "end": "2027-02-09T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-02-09T10:50",
    "end": "2027-02-09T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-02-10T10:50",
    "end": "2027-02-10T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-02-11T10:50",
    "end": "2027-02-11T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-11T10:50",
    "end": "2027-02-11T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-02-12T10:50",
    "end": "2027-02-12T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-15T10:50",
    "end": "2027-02-15T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-02-15T10:50",
    "end": "2027-02-15T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-02-16T10:50",
    "end": "2027-02-16T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-02-16T10:50",
    "end": "2027-02-16T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-02-17T10:50",
    "end": "2027-02-17T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-02-18T10:50",
    "end": "2027-02-18T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-18T10:50",
    "end": "2027-02-18T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-02-19T10:50",
    "end": "2027-02-19T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-22T10:50",
    "end": "2027-02-22T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-02-22T10:50",
    "end": "2027-02-22T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-02-23T10:50",
    "end": "2027-02-23T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-02-23T10:50",
    "end": "2027-02-23T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-02-24T10:50",
    "end": "2027-02-24T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-02-25T10:50",
    "end": "2027-02-25T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-02-25T10:50",
    "end": "2027-02-25T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "INTRAMURAUX - GYM A ET B",
+   "title": "Intramuraux – Gymnase A et B",
    "start": "2027-02-26T10:50",
    "end": "2027-02-26T11:50",
    "allDay": false,
+   "titleEn": "Intramurals – Gym A and B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-01T10:50",
    "end": "2027-03-01T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-03-01T10:50",
    "end": "2027-03-01T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-03-02T10:50",
    "end": "2027-03-02T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-03-02T10:50",
    "end": "2027-03-02T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-03T10:50",
    "end": "2027-03-03T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-03-04T10:50",
    "end": "2027-03-04T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-04T10:50",
    "end": "2027-03-04T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-08T10:50",
    "end": "2027-03-08T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-03-08T10:50",
    "end": "2027-03-08T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-03-09T10:50",
    "end": "2027-03-09T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-03-09T10:50",
    "end": "2027-03-09T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-10T10:50",
    "end": "2027-03-10T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-03-11T10:50",
    "end": "2027-03-11T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-11T10:50",
    "end": "2027-03-11T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-15T10:50",
    "end": "2027-03-15T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-03-15T10:50",
    "end": "2027-03-15T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-03-16T10:50",
    "end": "2027-03-16T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-03-16T10:50",
    "end": "2027-03-16T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-17T10:50",
    "end": "2027-03-17T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-03-18T10:50",
    "end": "2027-03-18T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-18T10:50",
    "end": "2027-03-18T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-22T10:50",
    "end": "2027-03-22T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-03-22T10:50",
    "end": "2027-03-22T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-03-23T10:50",
    "end": "2027-03-23T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-03-23T10:50",
    "end": "2027-03-23T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-24T10:50",
    "end": "2027-03-24T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-03-25T10:50",
    "end": "2027-03-25T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-25T10:50",
    "end": "2027-03-25T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-03-29T10:50",
    "end": "2027-03-29T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-03-29T10:50",
    "end": "2027-03-29T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-03-30T10:50",
    "end": "2027-03-30T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-03-30T10:50",
    "end": "2027-03-30T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-31T10:50",
    "end": "2027-03-31T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-04-01T10:50",
    "end": "2027-04-01T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-01T10:50",
    "end": "2027-04-01T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-05T10:50",
    "end": "2027-04-05T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-04-05T10:50",
    "end": "2027-04-05T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-04-06T10:50",
    "end": "2027-04-06T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-04-06T10:50",
    "end": "2027-04-06T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-04-07T10:50",
    "end": "2027-04-07T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-04-08T10:50",
    "end": "2027-04-08T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-08T10:50",
    "end": "2027-04-08T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-12T10:50",
    "end": "2027-04-12T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-04-12T10:50",
    "end": "2027-04-12T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-04-13T10:50",
    "end": "2027-04-13T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-04-13T10:50",
    "end": "2027-04-13T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-04-14T10:50",
    "end": "2027-04-14T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-04-15T10:50",
    "end": "2027-04-15T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-15T10:50",
    "end": "2027-04-15T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-19T10:50",
    "end": "2027-04-19T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-04-19T10:50",
    "end": "2027-04-19T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-04-20T10:50",
    "end": "2027-04-20T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-04-20T10:50",
    "end": "2027-04-20T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-04-21T10:50",
    "end": "2027-04-21T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-04-22T10:50",
    "end": "2027-04-22T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-22T10:50",
    "end": "2027-04-22T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-26T10:50",
    "end": "2027-04-26T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-04-26T10:50",
    "end": "2027-04-26T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-04-27T10:50",
    "end": "2027-04-27T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-04-27T10:50",
    "end": "2027-04-27T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-04-28T10:50",
    "end": "2027-04-28T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-04-29T10:50",
    "end": "2027-04-29T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-04-29T10:50",
    "end": "2027-04-29T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-03T10:50",
    "end": "2027-05-03T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-05-03T10:50",
    "end": "2027-05-03T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-05-04T10:50",
    "end": "2027-05-04T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-05-04T10:50",
    "end": "2027-05-04T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-05-05T10:50",
    "end": "2027-05-05T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-05-06T10:50",
    "end": "2027-05-06T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-06T10:50",
    "end": "2027-05-06T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-10T10:50",
    "end": "2027-05-10T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-05-10T10:50",
    "end": "2027-05-10T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-05-11T10:50",
    "end": "2027-05-11T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-05-11T10:50",
    "end": "2027-05-11T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-05-12T10:50",
    "end": "2027-05-12T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-05-13T10:50",
    "end": "2027-05-13T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-13T10:50",
    "end": "2027-05-13T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-17T10:50",
    "end": "2027-05-17T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-05-17T10:50",
    "end": "2027-05-17T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-05-18T10:50",
    "end": "2027-05-18T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-05-18T10:50",
    "end": "2027-05-18T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-05-19T10:50",
    "end": "2027-05-19T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-05-20T10:50",
    "end": "2027-05-20T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-20T10:50",
    "end": "2027-05-20T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-24T10:50",
    "end": "2027-05-24T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-05-24T10:50",
    "end": "2027-05-24T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-05-25T10:50",
    "end": "2027-05-25T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-05-25T10:50",
    "end": "2027-05-25T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-05-26T10:50",
    "end": "2027-05-26T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-05-27T10:50",
    "end": "2027-05-27T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-27T10:50",
    "end": "2027-05-27T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-05-31T10:50",
    "end": "2027-05-31T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFS",
+   "title": "Volleyball filles senior",
    "start": "2027-05-31T10:50",
    "end": "2027-05-31T11:50",
    "allDay": false,
+   "titleEn": "Senior girls volleyball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBG 78",
+   "title": "Basketball garçons 7e/8e",
    "start": "2027-06-01T10:50",
    "end": "2027-06-01T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SF 78 - GYM B",
+   "title": "Soccer filles 7e/8e – Gymnase B",
    "start": "2027-06-01T10:50",
    "end": "2027-06-01T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls soccer – Gym B",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "SG 78 - GYM A",
+   "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-06-02T10:50",
    "end": "2027-06-02T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 boys soccer – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "BBF 78 - GYM A",
+   "title": "Basketball filles 7e/8e – Gymnase A",
    "start": "2027-06-03T10:50",
    "end": "2027-06-03T11:50",
    "allDay": false,
+   "titleEn": "Grade 7/8 girls basketball – Gym A",
    "gym": true,
    "location": "Gymnase"
   },
   {
-   "title": "VBFJ - GYM B",
+   "title": "Volleyball filles junior – Gymnase B",
    "start": "2027-06-03T10:50",
    "end": "2027-06-03T11:50",
    "allDay": false,
+   "titleEn": "Junior girls volleyball – Gym B",
    "gym": true,
    "location": "Gymnase"
   }

@@ -299,7 +299,8 @@
     })
     .then(function (data) {
       allEvents = ((data && data.events) || []).filter(function (e) { return e && e.title && e.start; });
-      allEvents.forEach(function (e) { e.icon = window.gageEventIcon(e.title); });
+      // Gym events have an English name (titleEn); other events are typed in French only
+      allEvents.forEach(function (e) { e.icon = window.gageEventIcon(EN && e.titleEn ? e.titleEn : e.title); });
       try { show = localStorage.getItem("gage-cal-show") || "all"; } catch (e) {}
       if (!/^(all|school|gym)$/.test(show)) show = "all";
       applyFilter();

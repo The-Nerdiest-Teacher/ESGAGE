@@ -484,16 +484,16 @@ DESCRIPTION:Activités dans le Gym et maison hantée\nP1 (7e)\nP2 (8e)\nP3
  10e à 12e)
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-30-tournoi-filles-senior-bb-launchpad@esgage.ca
+UID:2026-10-30-tournoi-filles-senior-basketball-launchpad@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:Tournoi Filles Senior BB @ LaunchPad
+SUMMARY:Tournoi Filles Senior basketball @ LaunchPad
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-30-tournoi-garcons-senior-bb-launchpad@esgage.ca
+UID:2026-10-30-tournoi-garcons-senior-basketball-launchpad@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:Tournoi Garçons Senior BB @ LaunchPad
+SUMMARY:Tournoi Garçons Senior basketball @ LaunchPad
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 END:VEVENT
@@ -544,7 +544,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-04-9e-journee-invitons-nos-jeunes-au-travail@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:9e - Journée Invitons nos jeunes au travail
+SUMMARY:9e – Journée Invitons nos jeunes au travail
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 END:VEVENT
@@ -664,9 +664,9 @@ DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-17-tournoi-filles-seniors-a-jsf-bb@esgage.ca
+UID:2026-11-17-tournoi-filles-seniors-a-jsf-basketball@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:Tournoi Filles Séniors à JSF BB
+SUMMARY:Tournoi Filles Séniors à JSF basketball
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 END:VEVENT
@@ -693,7 +693,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-natation-competition-a-mcmaster@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:Natation - compétition à McMaster
+SUMMARY:Natation – compétition à McMaster
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 END:VEVENT
@@ -725,7 +725,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-improvisation-tournoi-regional-i-a-g-pv@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:Improvisation - Tournoi Régional I à G-PV\,
+SUMMARY:Improvisation – Tournoi Régional I à G-PV\,
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 END:VEVENT
@@ -918,7 +918,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-natation-competition-a-mcmaster@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:Natation - compétition à McMaster
+SUMMARY:Natation – compétition à McMaster
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 END:VEVENT
@@ -956,9 +956,9 @@ DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-filles-junior-2026-2027.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-11-vbfs-tournoi-elsie-macgill@esgage.ca
+UID:2026-12-11-volleyball-filles-senior-tournoi-elsie-macgill@esgage.ca
 DTSTAMP:20260801T000000Z
-SUMMARY:VBFS - Tournoi @ Elsie MacGill
+SUMMARY:Volleyball filles senior – Tournoi @ Elsie MacGill
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 END:VEVENT

@@ -76,7 +76,44 @@ def when(value, all_day):
     return value.astimezone(ZONE).strftime("%Y-%m-%dT%H:%M")
 
 
-def convert(ics_bytes, today):
+# ── Short forms typed in Outlook, spelled out on the site ────────────────
+# "VBFS" -> "Volleyball filles senior", "BBG 78" -> "Basketball garçons 7e/8e",
+# "SF 78" -> "Soccer filles 7e/8e" (Nick, 2026-12-11),
+# "GYM A ET B" -> "Gymnase A et B". Gym events also get an English name ("titleEn").
+TEAM_CODE = re.compile(r"\b(VB|BB|S)([FG])([JS])?(?:\s*(78|7/8|7-8|7e/8e)\b)?(?![A-Za-z0-9])")
+CODE_SPORTS = {"VB": ("Volleyball", "volleyball"), "BB": ("Basketball", "basketball"), "S": ("Soccer", "soccer")}
+CODE_GENDERS = {"F": ("filles", "girls"), "G": ("garçons", "boys")}
+CODE_LEVELS = {"J": ("junior", "Junior"), "S": ("senior", "Senior"), "78": ("7e/8e", "Grade 7/8")}
+GYM_PART = re.compile(r"\bGYM\s+([AB])(?:\s+ET\s+([AB]))?\b", re.I)
+
+
+def spell_out(title, english=False):
+    """The title with the short forms written in full, in French (or English)."""
+    def team(match):
+        sport, gender = CODE_SPORTS[match.group(1)], CODE_GENDERS[match.group(2)]
+        level_key = "78" if match.group(4) else match.group(3)
+        level = CODE_LEVELS.get(level_key)
+        if match.group(1) == "S" and not level:
+            return match.group(0)  # "SF" / "SG" alone could be something else
+        if english:
+            return " ".join(w for w in ((level[1] if level else ""), gender[1], sport[1]) if w)
+        return " ".join(w for w in (sport[0], gender[0], (level[0] if level else "")) if w)
+
+    def gym(match):
+        word, joiner = ("Gym", " and ") if english else ("Gymnase", " et ")
+        return word + " " + match.group(1).upper() + (joiner + match.group(2).upper() if match.group(2) else "")
+
+    text = TEAM_CODE.sub(team, title)
+    text = GYM_PART.sub(gym, text)
+    text = re.sub(r"\bINTRAMURAUX\b", "Intramurals" if english else "Intramuraux", text)
+    # BB / VB on their own: "Tournoi Filles Senior BB" -> "... basketball"
+    text = re.sub(r"\bBB\b", "basketball", text)
+    text = re.sub(r"\bVB\b", "volleyball", text)
+    text = re.sub(r"\s+-\s+", " – ", text)
+    return text[:1].upper() + text[1:]
+
+
+def convert(ics_bytes, today, english=False):
     calendar = icalendar.Calendar.from_ical(ics_bytes)
     start = school_year_start(today)
     end = today + dt.timedelta(days=400)
@@ -104,11 +141,13 @@ def convert(ics_bytes, today):
         description = clean_description(str(item.get("DESCRIPTION", "")))
 
         event = {
-            "title": title,
+            "title": spell_out(title),
             "start": when(begin, all_day),
             "end": when(finish, all_day),  # all-day: the day after the last day, as in Outlook
             "allDay": all_day,
         }
+        if english and spell_out(title, True) != event["title"]:
+            event["titleEn"] = spell_out(title, True)
         location = str(item.get("LOCATION", "")).strip()
         if location:
             event["location"] = location
@@ -453,7 +492,7 @@ def gym_events(today):
         print("::warning::Gym calendar could not be downloaded; keeping its events from last time.")
         return [e for e in load_json(OUT, {}).get("events", []) if e.get("gym")]
     print("Gym calendar sent %d event entries." % ics.count(b"BEGIN:VEVENT"))
-    events = convert(ics, today)
+    events = convert(ics, today, english=True)
     for e in events:
         e["gym"] = True
         e.setdefault("location", "Gymnase")
