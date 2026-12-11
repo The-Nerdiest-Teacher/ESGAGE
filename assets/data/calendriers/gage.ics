@@ -956,6 +956,13 @@ DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-filles-junior-2026-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-vbfs-tournoi-elsie-macgill@esgage.ca
+DTSTAMP:20260801T000000Z
+SUMMARY:VBFS - Tournoi @ Elsie MacGill
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-basketball-garcons-junior-vs-t-a-blakelock-h-s@esgage.ca
 DTSTAMP:20260801T000000Z
 SUMMARY:🏠 Basketball garçons junior vs T.A. Blakelock H.S.
