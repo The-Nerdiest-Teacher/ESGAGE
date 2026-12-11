@@ -12,9 +12,15 @@ Games are added automatically from the team pages' data (read only):
 Home and away games are both added; "home" says which (home = played at Gaétan-Gervais).
 A game already typed in Outlook (same day, same sport and opponent) is not added twice.
 
+The gym's own Outlook calendar (how the gym is used at lunch) is added too:
+its link is GYM_ICS_URL in the workflow. Its events get "gym": true, have their
+own colour and filter on the Calendrier page, and are left out of the home page
+"À venir" and of gage.ics (they have their own gymnase.ics).
+
 Calendars people can subscribe to (Calendrier page, "S'abonner") are written too:
   - assets/data/calendriers/gage.ics: the whole calendar (Outlook events and games)
   - assets/data/calendriers/matchs.ics: all games
+  - assets/data/calendriers/gymnase.ics: the gym at lunch
   - assets/data/calendriers/<team>.ics: one team's games, e.g. volleyball-garcons-senior.ics
   - assets/data/matchs-domicile.ics: home games only (the first one, kept at its old link)
 """
@@ -269,7 +275,7 @@ def page_games(today):
 
 def same_game(game, event):
     """True when an Outlook event looks like this game (same day, sport, opponent)."""
-    if event.get("game") or event["start"][:10] > game["start"][:10] or event["end"][:10] < game["start"][:10]:
+    if event.get("game") or event.get("gym") or event["start"][:10] > game["start"][:10] or event["end"][:10] < game["start"][:10]:
         return False
     title = plain(event["title"])
     sport = plain(game["title"]).split()[0]
@@ -394,7 +400,8 @@ def write_calendars(events, games):
     os.makedirs(FEEDS, exist_ok=True)
     teams = sorted({g["team"] for g in games}, key=lambda t: team_label(team_from_name(t)))
     calendars = [(GAMES_ICS, "Matchs à domicile – GAGE", [g for g in games if g["home"]], False),
-                 (os.path.join(FEEDS, "gage.ics"), "GAGE – Calendrier", events, True),
+                 (os.path.join(FEEDS, "gage.ics"), "GAGE – Calendrier", [e for e in events if not e.get("gym")], True),
+                 (os.path.join(FEEDS, "gymnase.ics"), "GAGE – Gymnase (midi)", [e for e in events if e.get("gym")], True),
                  (os.path.join(FEEDS, "matchs.ics"), "GAGE – Matchs", games, True)]
     for team in teams:
         calendars.append((os.path.join(FEEDS, team + ".ics"), "GAGE – " + team_label(team_from_name(team)),
@@ -434,6 +441,25 @@ def download(url):
     return None
 
 
+def gym_events(today):
+    """The gym's lunch calendar (GYM_ICS_URL), each event marked "gym"."""
+    url = os.environ.get("GYM_ICS_URL", "").strip()
+    if not url:
+        return []
+    if url.startswith("webcal://"):
+        url = "https://" + url[len("webcal://"):]
+    ics = download(url)
+    if not ics:
+        print("::warning::Gym calendar could not be downloaded; keeping its events from last time.")
+        return [e for e in load_json(OUT, {}).get("events", []) if e.get("gym")]
+    print("Gym calendar sent %d event entries." % ics.count(b"BEGIN:VEVENT"))
+    events = convert(ics, today)
+    for e in events:
+        e["gym"] = True
+        e.setdefault("location", "Gymnase")
+    return events
+
+
 def main():
     url = os.environ.get("CALENDAR_ICS_URL", "").strip()
     if not url:
@@ -450,8 +476,8 @@ def main():
     else:
         # Outlook didn't answer: keep its events from last time, still update the games
         print("::warning::Outlook calendar could not be downloaded; keeping its events from last time.")
-        outlook = [e for e in load_json(OUT, {}).get("events", []) if not e.get("game")]
-    events, games = add_games(outlook, today)
+        outlook = [e for e in load_json(OUT, {}).get("events", []) if not e.get("game") and not e.get("gym")]
+    events, games = add_games(outlook + gym_events(today), today)
     teams = write_calendars(events, games)
 
     text = json.dumps({"events": events, "teams": teams}, ensure_ascii=False, indent=1) + "\n"
