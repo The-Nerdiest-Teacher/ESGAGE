@@ -38,7 +38,7 @@
     ["camera", /\b(photo|photos)\b/],
     ["journal-text", /\b(bulletin|bulletins|releve)\b/],
     ["pencil-square", /\b(examen|examens|evaluation|test|oqre|tpcl)\b/],
-    ["trophy", /\b(tournoi|match|championnat|sport|sports|griffons)\b/],
+    ["trophy", /\b(tournoi|match|championnat|sport|sports|griffons|intramuraux|intramurals)\b/],
     ["people", /\b(parents|conseil d.ecole|rencontre|reunion|soiree d.information)\b/],
     ["megaphone", /\b(election|elections|conseil des eleves|assemblee)\b/],
     ["flag", /\b(francophonie|franco|fierte|drapeau)\b/],
