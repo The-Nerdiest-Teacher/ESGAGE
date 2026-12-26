@@ -24,39 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-09-28-basketball-filles-senior-vs-georgetown-d-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball filles senior vs Georgetown D.H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20260928T153000
-DTEND;TZID=America/Toronto:20260928T170000
-URL:https://esgage.ca/equipes/basketball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-05-volleyball-garcons-senior-vs-maclachlan-college@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball garçons senior vs MacLachlan College
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261005T153000
-DTEND;TZID=America/Toronto:20261005T170000
-URL:https://esgage.ca/equipes/volleyball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-07-basketball-filles-senior-vs-burlington-central-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball filles senior vs Burlington Central H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261007T153000
-DTEND;TZID=America/Toronto:20261007T170000
-URL:https://esgage.ca/equipes/basketball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-13-volleyball-filles-7e-8e-vs-harvest-oak@esgage.ca
 DTSTAMP:20260801T000000Z
 SUMMARY:Volleyball filles 7e/8e vs Harvest Oak
@@ -79,28 +46,6 @@ DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-garcons-78-2026-2027.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-19-volleyball-garcons-junior-vs-e-s-sainte-trinite@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball garçons junior vs E.S. Sainte-Trinite
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261019T153000
-DTEND;TZID=America/Toronto:20261019T170000
-URL:https://esgage.ca/equipes/volleyball-garcons-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-garcons-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-19-volleyball-garcons-senior-vs-e-s-sainte-trinite@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball garçons senior vs E.S. Sainte-Trinite
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261019T164500
-DTEND;TZID=America/Toronto:20261019T181500
-URL:https://esgage.ca/equipes/volleyball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-20-volleyball-garcons-7e-8e-vs-joshua-creek@esgage.ca
 DTSTAMP:20260801T000000Z
 SUMMARY:Volleyball garçons 7e/8e vs Joshua Creek
@@ -110,17 +55,6 @@ DTEND;TZID=America/Toronto:20261020T170000
 URL:https://esgage.ca/equipes/volleyball-garcons-78-2026-2027.html
 DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-garcons-78-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-21-basketball-filles-senior-vs-elsie-macgill-s-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball filles senior vs Elsie MacGill S.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261021T153000
-DTEND;TZID=America/Toronto:20261021T170000
-URL:https://esgage.ca/equipes/basketball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-filles-senior-2026-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-21-volleyball-filles-7e-8e-vs-posts-corners@esgage.ca
@@ -134,17 +68,6 @@ DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-filles-78-2026-2027.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-27-basketball-filles-senior-vs-e-s-sainte-trinite@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball filles senior vs E.S. Sainte-Trinite
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261027T140000
-DTEND;TZID=America/Toronto:20261027T153000
-URL:https://esgage.ca/equipes/basketball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-27-volleyball-garcons-7e-8e-vs-oodenawi@esgage.ca
 DTSTAMP:20260801T000000Z
 SUMMARY:Volleyball garçons 7e/8e vs Oodenawi
@@ -154,39 +77,6 @@ DTEND;TZID=America/Toronto:20261027T170000
 URL:https://esgage.ca/equipes/volleyball-garcons-78-2026-2027.html
 DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-garcons-78-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-28-basketball-filles-senior-vs-oakville-trafalgar-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball filles senior vs Oakville Trafalgar H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261028T140000
-DTEND;TZID=America/Toronto:20261028T153000
-URL:https://esgage.ca/equipes/basketball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-28-volleyball-garcons-senior-vs-acton-d-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball garçons senior vs Acton D.H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261028T153000
-DTEND;TZID=America/Toronto:20261028T170000
-URL:https://esgage.ca/equipes/volleyball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-28-volleyball-garcons-junior-vs-acton-d-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball garçons junior vs Acton D.H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261028T164500
-DTEND;TZID=America/Toronto:20261028T181500
-URL:https://esgage.ca/equipes/volleyball-garcons-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-garcons-junior-2026-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-29-volleyball-filles-7e-8e-vs-w-h-morden@esgage.ca
@@ -211,17 +101,6 @@ DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-garcons-78-2026-2027.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-03-volleyball-garcons-senior-vs-elsie-macgill-s-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball garçons senior vs Elsie MacGill S.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261103T153000
-DTEND;TZID=America/Toronto:20261103T170000
-URL:https://esgage.ca/equipes/volleyball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-05-volleyball-garcons-7e-8e-vs-harvest-oak@esgage.ca
 DTSTAMP:20260801T000000Z
 SUMMARY:Volleyball garçons 7e/8e vs Harvest Oak
@@ -242,250 +121,5 @@ DTEND;TZID=America/Toronto:20261112T170000
 URL:https://esgage.ca/equipes/volleyball-garcons-78-2026-2027.html
 DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
  s/volleyball-garcons-78-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-17-volleyball-garcons-senior-vs-academie-catholique-mere-teresa
- @esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball garçons senior vs Académie Catholique Mère-Teresa
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261117T151500
-DTEND;TZID=America/Toronto:20261117T164500
-URL:https://esgage.ca/equipes/volleyball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-23-basketball-garcons-senior-vs-nelson-high-school@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons senior vs Nelson High School
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261123T150000
-DTEND;TZID=America/Toronto:20261123T163000
-URL:https://esgage.ca/equipes/basketball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-basketball-garcons-senior-vs-iroquois-ridge-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons senior vs Iroquois Ridge H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261125T153000
-DTEND;TZID=America/Toronto:20261125T170000
-URL:https://esgage.ca/equipes/basketball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-basketball-garcons-senior-vs-georgetown-d-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons senior vs Georgetown D.H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261130T153000
-DTEND;TZID=America/Toronto:20261130T170000
-URL:https://esgage.ca/equipes/basketball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-volleyball-filles-senior-vs-maclachlan-college@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles senior vs MacLachlan College
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261201T153000
-DTEND;TZID=America/Toronto:20261201T170000
-URL:https://esgage.ca/equipes/volleyball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-basketball-garcons-junior-vs-acton-d-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons junior vs Acton D.H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261203T153000
-DTEND;TZID=America/Toronto:20261203T170000
-URL:https://esgage.ca/equipes/basketball-garcons-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-volleyball-filles-junior-vs-acton-d-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles junior vs Acton D.H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261208T153000
-DTEND;TZID=America/Toronto:20261208T170000
-URL:https://esgage.ca/equipes/volleyball-filles-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-volleyball-filles-senior-vs-acton-d-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles senior vs Acton D.H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261208T164500
-DTEND;TZID=America/Toronto:20261208T181500
-URL:https://esgage.ca/equipes/volleyball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-volleyball-filles-senior-vs-elsie-macgill-s-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles senior vs Elsie MacGill S.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261210T153000
-DTEND;TZID=America/Toronto:20261210T170000
-URL:https://esgage.ca/equipes/volleyball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-volleyball-filles-junior-vs-elsie-macgill-s-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles junior vs Elsie MacGill S.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261210T164500
-DTEND;TZID=America/Toronto:20261210T181500
-URL:https://esgage.ca/equipes/volleyball-filles-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-14-basketball-garcons-junior-vs-t-a-blakelock-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons junior vs T.A. Blakelock H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261214T143000
-DTEND;TZID=America/Toronto:20261214T160000
-URL:https://esgage.ca/equipes/basketball-garcons-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-14-basketball-garcons-senior-vs-frank-hayden-s-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons senior vs Frank Hayden S.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261214T160000
-DTEND;TZID=America/Toronto:20261214T173000
-URL:https://esgage.ca/equipes/basketball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-volleyball-filles-junior-vs-e-s-sainte-trinite@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles junior vs E.S. Sainte-Trinite
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20261215T153000
-DTEND;TZID=America/Toronto:20261215T170000
-URL:https://esgage.ca/equipes/volleyball-filles-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-06-basketball-garcons-senior-vs-oakville-trafalgar-h-s@esgage.c
- a
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons senior vs Oakville Trafalgar H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270106T151500
-DTEND;TZID=America/Toronto:20270106T164500
-URL:https://esgage.ca/equipes/basketball-garcons-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-06-basketball-garcons-junior-vs-elsie-macgill-s-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons junior vs Elsie MacGill S.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270106T163000
-DTEND;TZID=America/Toronto:20270106T180000
-URL:https://esgage.ca/equipes/basketball-garcons-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-07-volleyball-filles-senior-vs-aldershot-high-school@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles senior vs Aldershot High School
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270107T143000
-DTEND;TZID=America/Toronto:20270107T160000
-URL:https://esgage.ca/equipes/volleyball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-07-basketball-garcons-junior-vs-burlington-central-h-s@esgage.c
- a
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons junior vs Burlington Central H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270107T160000
-DTEND;TZID=America/Toronto:20270107T173000
-URL:https://esgage.ca/equipes/basketball-garcons-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-12-basketball-garcons-junior-vs-e-s-sainte-trinite@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Basketball garçons junior vs E.S. Sainte-Trinite
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270112T153000
-DTEND;TZID=America/Toronto:20270112T170000
-URL:https://esgage.ca/equipes/basketball-garcons-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/basketball-garcons-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-12-volleyball-filles-junior-vs-m-m-robinson-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles junior vs M.M. Robinson H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270112T153000
-DTEND;TZID=America/Toronto:20270112T170000
-URL:https://esgage.ca/equipes/volleyball-filles-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-junior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-12-volleyball-filles-senior-vs-m-m-robinson-h-s@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles senior vs M.M. Robinson H.S.
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270112T164500
-DTEND;TZID=America/Toronto:20270112T181500
-URL:https://esgage.ca/equipes/volleyball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-13-volleyball-filles-senior-vs-maclachlan-college@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles senior vs MacLachlan College
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270113T153000
-DTEND;TZID=America/Toronto:20270113T170000
-URL:https://esgage.ca/equipes/volleyball-filles-senior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-senior-2026-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-13-volleyball-filles-junior-vs-e-s-sainte-trinite@esgage.ca
-DTSTAMP:20260801T000000Z
-SUMMARY:Volleyball filles junior vs E.S. Sainte-Trinite
-LOCATION:Gaétan-Gervais
-DTSTART;TZID=America/Toronto:20270113T164500
-DTEND;TZID=America/Toronto:20270113T181500
-URL:https://esgage.ca/equipes/volleyball-filles-junior-2026-2027.html
-DESCRIPTION:Match à domicile\nPage de l'équipe : https://esgage.ca/equipe
- s/volleyball-filles-junior-2026-2027.html
 END:VEVENT
 END:VCALENDAR
