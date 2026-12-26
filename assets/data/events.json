@@ -694,6 +694,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-01-06T10:50",
+   "end": "2027-01-06T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-01-06T10:50",
    "end": "2027-01-06T11:50",
@@ -762,6 +771,15 @@
    "end": "2027-01-12T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-01-13T10:50",
+   "end": "2027-01-13T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -838,6 +856,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-01-20T10:50",
+   "end": "2027-01-20T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-01-20T10:50",
    "end": "2027-01-20T11:50",
@@ -906,6 +933,15 @@
    "end": "2027-01-26T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-01-27T10:50",
+   "end": "2027-01-27T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -982,6 +1018,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-02-03T10:50",
+   "end": "2027-02-03T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-02-03T10:50",
    "end": "2027-02-03T11:50",
@@ -1050,6 +1095,15 @@
    "end": "2027-02-09T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-02-10T10:50",
+   "end": "2027-02-10T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1126,6 +1180,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-02-17T10:50",
+   "end": "2027-02-17T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-02-17T10:50",
    "end": "2027-02-17T11:50",
@@ -1194,6 +1257,15 @@
    "end": "2027-02-23T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-02-24T10:50",
+   "end": "2027-02-24T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1270,6 +1342,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-03-03T10:50",
+   "end": "2027-03-03T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-03T10:50",
    "end": "2027-03-03T11:50",
@@ -1329,6 +1410,15 @@
    "end": "2027-03-09T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-03-10T10:50",
+   "end": "2027-03-10T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1396,6 +1486,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-03-17T10:50",
+   "end": "2027-03-17T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-17T10:50",
    "end": "2027-03-17T11:50",
@@ -1455,6 +1554,15 @@
    "end": "2027-03-23T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-03-24T10:50",
+   "end": "2027-03-24T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1522,6 +1630,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-03-31T10:50",
+   "end": "2027-03-31T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-03-31T10:50",
    "end": "2027-03-31T11:50",
@@ -1581,6 +1698,15 @@
    "end": "2027-04-06T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-04-07T10:50",
+   "end": "2027-04-07T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1648,6 +1774,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-04-14T10:50",
+   "end": "2027-04-14T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-04-14T10:50",
    "end": "2027-04-14T11:50",
@@ -1707,6 +1842,15 @@
    "end": "2027-04-20T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-04-21T10:50",
+   "end": "2027-04-21T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1774,6 +1918,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-04-28T10:50",
+   "end": "2027-04-28T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-04-28T10:50",
    "end": "2027-04-28T11:50",
@@ -1833,6 +1986,15 @@
    "end": "2027-05-04T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-05-05T10:50",
+   "end": "2027-05-05T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -1900,6 +2062,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-05-12T10:50",
+   "end": "2027-05-12T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-05-12T10:50",
    "end": "2027-05-12T11:50",
@@ -1959,6 +2130,15 @@
    "end": "2027-05-18T11:50",
    "allDay": false,
    "titleEn": "Grade 7/8 girls soccer – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-05-19T10:50",
+   "end": "2027-05-19T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   },
@@ -2026,6 +2206,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-05-26T10:50",
+   "end": "2027-05-26T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-05-26T10:50",
    "end": "2027-05-26T11:50",
@@ -2089,6 +2278,15 @@
    "location": "Gymnase"
   },
   {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-06-02T10:50",
+   "end": "2027-06-02T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
    "title": "Soccer garçons 7e/8e – Gymnase A",
    "start": "2027-06-02T10:50",
    "end": "2027-06-02T11:50",
@@ -2112,6 +2310,42 @@
    "end": "2027-06-03T11:50",
    "allDay": false,
    "titleEn": "Junior girls volleyball – Gym B",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-06-09T10:50",
+   "end": "2027-06-09T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-06-16T10:50",
+   "end": "2027-06-16T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-06-23T10:50",
+   "end": "2027-06-23T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
+   "gym": true,
+   "location": "Gymnase"
+  },
+  {
+   "title": "Basketball garçons 7e/8e",
+   "start": "2027-06-30T10:50",
+   "end": "2027-06-30T11:50",
+   "allDay": false,
+   "titleEn": "Grade 7/8 boys basketball",
    "gym": true,
    "location": "Gymnase"
   }
