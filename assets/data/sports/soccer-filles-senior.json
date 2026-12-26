@@ -2,7 +2,8 @@
   "label": "Soccer — Filles Senior",
   "leagueid": 28,
   "schoolid": 12,
-  "updated": "Wed, 16 Dec 2026 14:12:49 GMT",
+  "updated": "Sat, 26 Dec 2026 15:13:42 GMT",
   "standings": [],
-  "scores": []
+  "scores": [],
+  "error": "Cannot access contents of url \"https://hssaa.ca/displayStandings.php?leagueid=28\". Extension manifest must request permission to access this host."
 }
